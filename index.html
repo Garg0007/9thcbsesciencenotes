@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>GYANU AI — CBSE Class 9 Science Smart Notes Reader (13 Chapters) | By Rishi Sir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+  <!-- PDF.js for Secure Canvas-Based Custom PDF Reader (Works on Mobile & Desktop without Download) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --primary-dark: #312e81;
+      --violet: #7c3aed;
+      --teal: #0d9488;
+      --teal-light: #14b8a6;
+      --amber: #f59e0b;
+      --danger: #ef4444;
+      --success: #10b981;
+      --bg-main: #f1f5f9;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #cbd5e1;
+      --header-grad: linear-gradient(135deg, #312e81 0%, #4f46e5 48%, #0d9488 100%);
+      --shadow-md: 0 10px 26px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 18px 40px rgba(79, 70, 229, 0.18);
+    }
+
+    body.dark-mode {
+      --bg-main: #090d16;
+      --card-bg: #131c31;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: #2a3754;
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 18px 42px rgba(0, 0, 0, 0.65);
+    }
+
+    /* ANTI-COPY & ANTI-PRINT PROTECTION */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+
+    @media print {
+      body { display: none !important; }
+    }
+
+    input {
+      -webkit-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.55;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      padding-bottom: 48px;
+    }
+
+    .app-container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 14px;
+    }
+
+    /* ================= HEADER ================= */
+    .top-header {
+      background: var(--header-grad);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 18px 22px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .owl-logo {
+      width: 62px;
+      height: 62px;
+      background: #ffffff;
+      border-radius: 50%;
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+      border: 2.5px solid #5eead4;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .owl-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .brand-titles h1 {
+      font-size: 1.38rem;
+      font-weight: 800;
+      line-height: 1.22;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.22);
+    }
+
+    .brand-titles p {
+      font-size: 0.85rem;
+      opacity: 0.94;
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .action-btn {
+      background: rgba(255, 255, 255, 0.18);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .action-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .home-btn {
+      background: rgba(255, 255, 255, 0.95);
+      color: #1e1b4b;
+      border: none;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+    }
+
+    .home-btn:hover {
+      background: #ffffff;
+      color: #312e81;
+    }
+
+    .intro-trigger-btn {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35);
+    }
+
+    .feedback-btn {
+      background: linear-gradient(135deg, #25D366, #16a34a);
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.35);
+    }
+
+    /* ================= PROGRESS HUD ================= */
+    .hud-bar {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border-color);
+      border-radius: 18px;
+      padding: 14px 18px;
+      margin-top: 14px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hud-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .hud-stats {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .stat-chip {
+      background: var(--bg-main);
+      border: 1.5px solid var(--border-color);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .stat-chip.done { border-color: #34d399; color: #047857; background: #ecfdf5; }
+    body.dark-mode .stat-chip.done { background: rgba(16,185,129,0.2); color: #6ee7b7; }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: var(--bg-main);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #4f46e5, #7c3aed, #14b8a6);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    /* ================= FILTERS & SEARCH ================= */
+    .nav-panel {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      box-shadow: var(--shadow-md);
+      border: 1.5px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .branch-tabs {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .pill-tab {
+      background: var(--bg-main);
+      color: var(--text-main);
+      border: 1.5px solid var(--border-color);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .pill-tab.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+      box-shadow: 0 4px 10px rgba(79, 70, 229, 0.28);
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 2px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.9rem;
+      font-weight: 600;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary);
+    }
+
+    /* ================= CHAPTER NOTES CARDS GRID ================= */
+    .chapters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .ch-card {
+      background: var(--card-bg);
+      border: 2px solid var(--border-color);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .ch-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--primary);
+    }
+
+    .ch-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ch-num-badge {
+      background: linear-gradient(135deg, var(--primary), var(--violet));
+      color: #fff;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .ch-branch-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(13, 148, 136, 0.14);
+      color: var(--teal);
+    }
+    body.dark-mode .ch-branch-badge { color: #5eead4; }
+
+    .ch-title {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.38;
+    }
+
+    .ch-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .read-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .read-btn {
+      flex: 1;
+      padding: 12px 15px;
+      border-radius: 13px;
+      border: none;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #ffffff;
+      background: linear-gradient(135deg, #4f46e5, #0d9488);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      transition: transform 0.18s ease, opacity 0.18s ease;
+    }
+
+    .read-btn:hover { transform: translateY(-1px); opacity: 0.95; }
+
+    .check-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      border: 2px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.2s;
+    }
+
+    .check-btn.watched {
+      background: #dcfce7;
+      border-color: #10b981;
+      color: #047857;
+    }
+    body.dark-mode .check-btn.watched {
+      background: rgba(16, 185, 129, 0.25);
+      color: #6ee7b7;
+    }
+
+    /* ================= CUSTOM SECURE PDF READER MODAL ================= */
+    .pdf-modal {
+      position: fixed;
+      inset: 0;
+      background: #0f172a;
+      z-index: 9995;
+      display: none;
+      flex-direction: column;
+    }
+
+    .pdf-modal.open {
+      display: flex;
+    }
+
+    .pdf-toolbar {
+      background: linear-gradient(135deg, #1e1b4b 0%, #312e81 60%, #0f766e 100%);
+      color: #fff;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      border-bottom: 2px solid #5eead4;
+      flex-shrink: 0;
+    }
+
+    .pdf-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 180px;
+      flex: 1;
+    }
+
+    .pdf-doc-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 360px;
+    }
+
+    .pdf-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .pdf-btn {
+      background: rgba(255,255,255,0.16);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.32);
+      padding: 6px 11px;
+      border-radius: 9px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .pdf-btn:hover { background: rgba(255,255,255,0.28); }
+    .pdf-btn.close-reader { background: #ef4444; border-color: #f87171; }
+
+    .page-indicator {
+      background: rgba(0,0,0,0.3);
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #5eead4;
+    }
+
+    .pdf-viewport {
+      flex: 1;
+      overflow: auto;
+      background: #1e293b;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 18px 10px 36px;
+      position: relative;
+    }
+
+    .pdf-loader {
+      color: #5eead4;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-top: 60px;
+      text-align: center;
+    }
+
+    .canvas-wrapper {
+      position: relative;
+      display: inline-block;
+      box-shadow: 0 12px 36px rgba(0,0,0,0.55);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    #pdfCanvas {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      pointer-events: none;
+    }
+
+    .pdf-watermark {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0.08;
+      font-size: 2rem;
+      font-weight: 800;
+      color: #1e1b4b;
+      transform: rotate(-30deg);
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .pdf-bottom-nav {
+      background: #0f172a;
+      border-top: 1px solid #334155;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    /* ================= INTRO MODAL ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9998;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--card-bg);
+      border-radius: 24px;
+      padding: 24px;
+      width: 100%;
+      max-width: 560px;
+      border: 2.5px solid var(--primary);
+      box-shadow: 0 24px 54px rgba(0,0,0,0.4);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid var(--border-color);
+    }
+
+    .modal-header h2 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    body.dark-mode .modal-header h2 { color: #a5b4fc; }
+
+    .close-x {
+      background: var(--bg-main);
+      border: 1.5px solid var(--border-color);
+      color: var(--text-main);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .intro-script-box {
+      background: var(--bg-main);
+      border-left: 4px solid var(--teal);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      margin-bottom: 16px;
+    }
+
+    .intro-script-box ol {
+      margin: 8px 0 8px 20px;
+    }
+
+    .intro-script-box li {
+      margin-bottom: 5px;
+    }
+
+    .intro-wa-note {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(22, 163, 74, 0.35);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .modal-audio-controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .audio-cta {
+      flex: 1;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: none;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      color: #fff;
+      background: linear-gradient(135deg, #4f46e5, #0d9488);
+    }
+
+    .audio-cta.stop {
+      background: #ef4444;
+      flex: 0.5;
+    }
+
+    /* ================= FOOTER & COPYRIGHT ================= */
+    .footer-card {
+      margin-top: 26px;
+      background: var(--header-grad);
+      color: #fff;
+      border-radius: 20px;
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .wa-btn {
+      background: #25D366;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.86rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .copyright-strip {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 10px;
+      border-top: 1.5px solid var(--border-color);
+    }
+
+    /* ================= UNAUTHORIZED LOCK SCREEN ================= */
+    .lock-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 24px;
+      text-align: center;
+    }
+    .lock-card {
+      background: #1e293b;
+      border: 2px solid #ef4444;
+      border-radius: 22px;
+      padding: 32px 24px;
+      max-width: 480px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
+    .lock-card h1 { color: #f87171; font-size: 1.5rem; margin-bottom: 10px; }
+    .lock-card p { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 14px; }
+
+    @media (max-width: 600px) {
+      .pdf-doc-title { max-width: 180px; font-size: 0.82rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="app-container" id="mainApp">
+  <!-- HEADER (Clean 4-Button Layout) -->
+  <header class="top-header">
+    <div class="brand-left">
+      <div class="owl-logo" title="Gyanu AI By Rishi Sir">
+        <img src="channels4_profile (1).jpg" alt="Gyanu AI" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22><rect width=%22120%22 height=%22120%22 rx=%2260%22 fill=%22%23312e81%22/><text x=%2260%22 y=%2260%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2217%22 fill=%22%235eead4%22 text-anchor=%22middle%22>Gyanu AI</text><text x=%2260%22 y=%2280%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2211%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>By Rishi Sir</text></svg>';" />
+      </div>
+      <div class="brand-titles">
+        <h1>📘 CBSE Class 9 Science — Smart Notes Hub</h1>
+        <p>GYANU AI By Rishi Sir • All 13 Chapters Secure In-Page PDF Reader</p>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <a href="https://9thcbsesciencehome.vercel.app" class="action-btn home-btn">🏠 Home</a>
+      <button class="action-btn intro-trigger-btn" onclick="openIntroModal()">🎙️ Section Intro</button>
+      <a href="https://wa.me/919251477188?text=Namaste%20Rishi%20Sir!%20Main%20Gyanu%20AI%20par%20Class%209%20Science%20Smart%20Notes%20Hub%20use%20kar%20raha%2Frahi%20hoon.%20Mera%20feedback%20%2F%20dusre%20subjects%20ke%20liye%20request%20hai%3A%20" target="_blank" rel="noopener noreferrer" class="action-btn feedback-btn">💬 Feedback</a>
+      <button class="action-btn" id="themeBtn" onclick="toggleDarkMode()">🌙 Night</button>
+    </div>
+  </header>
+
+  <!-- PROGRESS HUD -->
+  <section class="hud-bar">
+    <div class="hud-top">
+      <div class="hud-stats">
+        <span class="stat-chip">📄 Total Chapters: <strong>13</strong></span>
+        <span class="stat-chip done">✅ Completed: <strong id="readCount">0 / 13 (0%)</strong></span>
+      </div>
+      <button class="pill-tab" onclick="resetProgress()" style="font-size:0.75rem;">↺ Reset Reading Progress</button>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="readProgressBar"></div>
+    </div>
+  </section>
+
+  <!-- BRANCH FILTERS & SEARCH -->
+  <section class="nav-panel">
+    <div class="branch-tabs">
+      <button class="pill-tab active" onclick="filterBranch('all', this)">📚 All 13 Chapters</button>
+      <button class="pill-tab" onclick="filterBranch('bio', this)">🧬 Biology (Ch 2,3,11,12)</button>
+      <button class="pill-tab" onclick="filterBranch('chem', this)">🧪 Chemistry (Ch 5,8,9)</button>
+      <button class="pill-tab" onclick="filterBranch('phy', this)">⚡ Physics (Ch 4,6,7,10)</button>
+      <button class="pill-tab" onclick="filterBranch('inquiry', this)">🌍 Inquiry & Earth (Ch 1,13)</button>
+    </div>
+    <input type="text" id="searchInput" class="search-input" placeholder="🔍 Search chapter name or number (e.g., Cell, Motion, Atom, Sound)..." oninput="renderChapters()" />
+  </section>
+
+  <!-- CHAPTERS GRID -->
+  <main class="chapters-grid" id="chaptersGrid"></main>
+
+  <!-- FOOTER -->
+  <footer class="footer-card">
+    <div>
+      <h3 style="font-size:1.05rem;font-weight:800;">🦉 GYANU AI By Rishi Sir — CBSE Class 9 Science Studio</h3>
+      <p style="font-size:0.82rem;opacity:0.92;">Read Smart Notes → Return to Home for Videos, Audio, Flashcards & Quiz</p>
+    </div>
+    <a href="https://wa.me/919251477188?text=Namaste%20Rishi%20Sir!%20Main%20Gyanu%20AI%20par%20Class%209%20Science%20Smart%20Notes%20Hub%20use%20kar%20raha%2Frahi%20hoon.%20Mera%20feedback%20%2F%20dusre%20subjects%20ke%20liye%20request%20hai%3A%20" target="_blank" rel="noopener noreferrer" class="wa-btn">
+      💬 Share Feedback / Request Subjects: 9251477188
+    </a>
+  </footer>
+
+  <!-- MANDATORY COPYRIGHT NOTICE -->
+  <div class="copyright-strip">
+    © 2026 Gyanu AI by Rishi Sir. All Rights Reserved.
+  </div>
+</div>
+
+<!-- CUSTOM SECURE PDF READER MODAL (NO DOWNLOAD / NO PRINT) -->
+<div class="pdf-modal" id="pdfModal">
+  <div class="pdf-toolbar">
+    <div class="pdf-title-wrap">
+      <span>📘</span>
+      <div class="pdf-doc-title" id="pdfDocTitle">Chapter Notes</div>
+    </div>
+
+    <div class="pdf-controls">
+      <button class="pdf-btn" onclick="zoomPDF(-0.2)" title="Zoom Out">➖</button>
+      <span class="page-indicator" id="zoomLabel">100%</span>
+      <button class="pdf-btn" onclick="zoomPDF(0.2)" title="Zoom In">➕</button>
+      <span class="page-indicator" id="pageIndicator">Page 1 / 1</span>
+      <button class="pdf-btn close-reader" onclick="closePDFReader()">✕ Close</button>
+    </div>
+  </div>
+
+  <div class="pdf-viewport" id="pdfViewport">
+    <div class="pdf-loader" id="pdfLoader">⏳ Loading secure notes... Please wait.</div>
+    <div class="canvas-wrapper" id="canvasWrapper" style="display:none;">
+      <canvas id="pdfCanvas"></canvas>
+      <div class="pdf-watermark">© Gyanu AI by Rishi Sir</div>
+    </div>
+  </div>
+
+  <div class="pdf-bottom-nav">
+    <button class="pdf-btn" id="prevPageBtn" onclick="changePage(-1)">⬅️ Prev Page</button>
+    <button class="pdf-btn" id="nextPageBtn" onclick="changePage(1)">Next Page ➡️</button>
+    <button class="pdf-btn" style="background:#10b981;border:none;" onclick="markCurrentChapterDone()">✅ Mark Completed</button>
+  </div>
+</div>
+
+<!-- SECTION INTRO MODAL -->
+<div class="modal-backdrop" id="introModal" onclick="if(event.target===this) closeIntroModal()">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>🎙️ Smart Notes Hub — Section Intro</h2>
+      <button class="close-x" onclick="closeIntroModal()">✕</button>
+    </div>
+
+    <div class="intro-script-box">
+      <p><strong>Hello students!</strong> Welcome to <strong>GYANU AI by Rishi Sir</strong> — Class 9 CBSE Science ke <strong>Smart Notes Hub</strong> mein aapka swagat hai!</p>
+      <p style="margin-top:8px;">Yahan aapko aapki NCERT Science book ke <strong>sabhi 13 chapters</strong> ke crisp aur exam-focused revision notes milenge, jo bina kisi download ya login ke seedhe aapke mobile ya laptop screen par khulte hain.</p>
+      <p style="margin-top:8px;"><strong>Is section ka best use kaise karein?</strong></p>
+      <ol>
+        <li>Upar diye gaye <strong>Subject Filter</strong> ya <strong>Search Bar</strong> se apna chapter chunein.</li>
+        <li><strong>Read Notes</strong> button par click karein — notes ek clean <strong>In-Page Reader</strong> mein khulenge jahan aap <strong>Zoom In/Out</strong> aur <strong>Next/Prev Page</strong> use kar sakte hain.</li>
+        <li>Har chapter padhne ke baad <strong>Mark Completed</strong> dabayein taaki aapki preparation progress track hoti rahe.</li>
+        <li>Notes revise karne ke baad, <strong>🏠 Home</strong> button par jaakar <strong>Flashcards</strong> aur <strong>Quiz Arena</strong> se apni taiyari test karein!</li>
+      </ol>
+      <div class="intro-wa-note">
+        💬 <strong>Special Note:</strong> Aur haan, agar aapko Maths, SST ya dusre subjects ke liye bhi aisa hi smart study material chahiye, ya aap apna feedback share karna chahte hain, toh upar diye gaye <strong>Feedback</strong> button se seedha <strong>Rishi Sir</strong> ko WhatsApp par connect karein! <strong>All the best!</strong>
+      </div>
+    </div>
+
+    <div class="modal-audio-controls">
+      <button class="audio-cta" id="playIntroBtn" onclick="playIntroAudio()">🔊 Listen Hinglish Intro</button>
+      <button class="audio-cta stop" onclick="stopIntroAudio()">⏹ Stop</button>
+    </div>
+  </div>
+</div>
+
+<!-- Optional custom MP3 voiceover (place intro_notes.mp3 in same folder to override TTS) -->
+<audio id="customIntroAudio" src="intro_notes.mp3" preload="none"></audio>
+
+<script>
+  /* ================= 1. DOMAIN LOCK SECURITY ================= */
+  (function enforceDomainLock() {
+    const allowedDomains = [
+      '9thcbsesciencenotes.vercel.app',
+      'www.9thcbsesciencenotes.vercel.app',
+      '9thsciencenotes.vercel.app',
+      'localhost',
+      '127.0.0.1'
+    ];
+    const currentHost = window.location.hostname.toLowerCase();
+    if (!allowedDomains.includes(currentHost)) {
+      document.body.innerHTML = `
+        <div class="lock-screen">
+          <div class="lock-card">
+            <h1>🔒 Unauthorized Copy Detected</h1>
+            <p>This educational web application is protected and authorized to run only on the official <strong>GYANU AI by Rishi Sir</strong> portal (<strong>9thcbsesciencenotes.vercel.app</strong>).</p>
+            <p style="font-size:0.82rem;color:#94a3b8;margin-top:16px;">© 2026 Gyanu AI by Rishi Sir. All Rights Reserved.</p>
+          </div>
+        </div>
+      `;
+      throw new Error('Unauthorized Domain');
+    }
+  })();
+
+  /* ================= 2. ANTI-COPY & ANTI-PRINT PROTECTION ================= */
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('keydown', e => {
+    if (
+      e.key === 'F12' ||
+      (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key.toUpperCase())) ||
+      (e.ctrlKey && ['U', 'S', 'C', 'P'].includes(e.key.toUpperCase()))
+    ) {
+      e.preventDefault();
+    }
+  });
+
+  /* ================= 3. PDF.JS WORKER CONFIG ================= */
+  if (window.pdfjsLib) {
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  }
+
+  /* ================= 4. CHAPTERS & EXACT GITHUB PDF FILENAMES ================= */
+  const notesChapters = [
+    { num: 1,  branch: 'inquiry', branchName: '🔬 Scientific Inquiry', title: 'Exploration: Entering the World of Secondary Science', size: '2.6 MB', file: 'Chapter-1 Exploration_ Entering the World of Secondary Science.pdf' },
+    { num: 2,  branch: 'bio',     branchName: '🧬 Biology',            title: 'Cell: The Building Block of Life',                      size: '3.7 MB', file: 'Chapter-2 Cell_ The Building Block of Life.pdf' },
+    { num: 3,  branch: 'bio',     branchName: '🧬 Biology',            title: 'Tissues in Action',                                     size: '3.0 MB', file: 'Chapter-3 Tissues in Action.pdf' },
+    { num: 4,  branch: 'phy',     branchName: '⚡ Physics',            title: 'Describing Motion Around Us',                           size: '3.5 MB', file: 'Chapter-4 Describing Motion Around Us.pdf' },
+    { num: 5,  branch: 'chem',    branchName: '🧪 Chemistry',          title: 'Exploring Mixtures and their Separation',               size: '6.8 MB', file: 'Chapter-5 Exploring Mixtures and their Separation.pdf' },
+    { num: 6,  branch: 'phy',     branchName: '⚡ Physics',            title: 'How Forces Affect Motion',                              size: '2.5 MB', file: 'Chapter-6 How Forces Affect Motion.pdf' },
+    { num: 7,  branch: 'phy',     branchName: '⚡ Physics',            title: 'Work, Energy, and Simple Machines',                     size: '3.0 MB', file: 'Chapter-7 Work, Energy, and Simple Machines.pdf' },
+    { num: 8,  branch: 'chem',    branchName: '🧪 Chemistry',          title: 'Journey Inside the Atom',                               size: '2.8 MB', file: 'Chapter-8 Journey Inside the Atom.pdf' },
+    { num: 9,  branch: 'chem',    branchName: '🧪 Chemistry',          title: 'Atomic Foundations of Matter',                          size: '2.9 MB', file: 'Chapter-9 Atomic Foundations of Matter.pdf' },
+    { num: 10, branch: 'phy',     branchName: '⚡ Physics',            title: 'Sound Waves: Characteristics and Applications',         size: '2.9 MB', file: 'Chapter-10 Sound Waves_ Characteristics and Applications.pdf' },
+    { num: 11, branch: 'bio',     branchName: '🧬 Biology',            title: 'Reproduction: How Life Continues',                      size: '3.0 MB', file: 'Chapter-11 Reproduction_ How Life Continues .pdf' },
+    { num: 12, branch: 'bio',     branchName: '🧬 Biology',            title: 'Patterns in Life: Diversity and Classification',        size: '2.4 MB', file: 'Chapter-12 Patterns in Life Diversity and Classification.pdf' },
+    { num: 13, branch: 'inquiry', branchName: '🌍 Earth & Science',    title: 'Earth as a System: Energy, Matter, and Life',           size: '2.9 MB', file: 'Chapter-13 Earth as a System_ Energy, Matter, and Life.pdf' }
+  ];
+
+  const INTRO_SCRIPT_TEXT = "Hello students! Welcome to Gyanu AI by Rishi Sir. Class 9 CBSE Science ke Smart Notes Hub mein aapka swagat hai! Yahan aapko aapki NCERT Science book ke sabhi 13 chapters ke crisp aur exam focused revision notes milenge, jo bina kisi download ya login ke seedhe aapke mobile ya laptop screen par khulte hain. Is section ka best use karne ke liye, upar diye gaye Subject Filter ya Search Bar se apna chapter chunein. Read Notes button par click karein, notes ek clean In-Page Reader mein khulenge jahan aap Zoom aur Next ya Previous page use kar sakte hain. Har chapter padhne ke baad Mark Completed dabayein taaki aapki preparation progress track hoti rahe. Notes revise karne ke baad, Home button par jaakar Flashcards aur Quiz Arena se apni taiyari test karein! Aur haan, agar aapko Maths, SST ya dusre subjects ke liye bhi aisa hi smart study material chahiye, ya aap apna feedback share karna chahte hain, toh upar diye gaye Feedback button se seedha Rishi Sir ko WhatsApp par connect karein! All the best!";
+
+  const KEY_READ = 'gyanu_cbse9_notes_read_v1';
+  const KEY_DARK = 'gyanu_cbse9_fc_dark_v1';
+
+  let currentBranch = 'all';
+  let readMap = {};
+  try { readMap = JSON.parse(localStorage.getItem(KEY_READ) || '{}'); } catch (e) { readMap = {}; }
+
+  // PDF Reader State
+  let pdfDoc = null;
+  let pageNum = 1;
+  let pageRendering = false;
+  let pageNumPending = null;
+  let scale = 1.2;
+  let currentOpenChapter = null;
+
+  function saveRead() {
+    try { localStorage.setItem(KEY_READ, JSON.stringify(readMap)); } catch (e) {}
+  }
+
+  function toggleRead(num) {
+    const k = `ch_${num}`;
+    if (readMap[k]) delete readMap[k];
+    else readMap[k] = true;
+    saveRead();
+    updateProgress();
+    renderChapters();
+  }
+
+  function markCurrentChapterDone() {
+    if (currentOpenChapter !== null) {
+      readMap[`ch_${currentOpenChapter}`] = true;
+      saveRead();
+      updateProgress();
+      renderChapters();
+      closePDFReader();
+    }
+  }
+
+  function resetProgress() {
+    if (!confirm('Reset all completed chapter checkmarks?')) return;
+    readMap = {};
+    saveRead();
+    updateProgress();
+    renderChapters();
+  }
+
+  function updateProgress() {
+    const total = notesChapters.length;
+    const done = Object.keys(readMap).length;
+    const pct = Math.round((done / total) * 100);
+    document.getElementById('readCount').textContent = `${done} / ${total} (${pct}%)`;
+    document.getElementById('readProgressBar').style.width = pct + '%';
+  }
+
+  function filterBranch(branch, btn) {
+    currentBranch = branch;
+    document.querySelectorAll('.branch-tabs .pill-tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderChapters();
+  }
+
+  function renderChapters() {
+    const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    const grid = document.getElementById('chaptersGrid');
+
+    const filtered = notesChapters.filter(ch => {
+      const matchBranch = currentBranch === 'all' || ch.branch === currentBranch;
+      const matchQuery = !q || ch.title.toLowerCase().includes(q) || String(ch.num).includes(q) || ch.branchName.toLowerCase().includes(q);
+      return matchBranch && matchQuery;
+    });
+
+    if (filtered.length === 0) {
+      grid.innerHTML = `<div class="ch-card" style="grid-column:1/-1;text-align:center;">No chapters matched your search. Try another keyword.</div>`;
+      return;
+    }
+
+    grid.innerHTML = filtered.map(ch => {
+      const isDone = !!readMap[`ch_${ch.num}`];
+      return `
+        <article class="ch-card">
+          <div>
+            <div class="ch-top">
+              <span class="ch-num-badge">Chapter ${ch.num}</span>
+              <span class="ch-branch-badge">${ch.branchName}</span>
+            </div>
+            <h2 class="ch-title" style="margin-top:10px;">${ch.title}</h2>
+            <div class="ch-meta-row">
+              <span>📘 Secure PDF Notes</span>
+              <span>📦 ${ch.size}</span>
+            </div>
+          </div>
+
+          <div class="read-row">
+            <button class="read-btn" onclick="openPDFReader(${ch.num})">
+              <span>📖 Read Notes</span>
+              <span>🔒 View Only</span>
+            </button>
+            <button class="check-btn ${isDone ? 'watched' : ''}" onclick="toggleRead(${ch.num})" title="Mark Chapter Completed">${isDone ? '✅' : '○'}</button>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  /* ================= 5. SECURE CUSTOM PDF READER (CANVAS RENDER) ================= */
+  function openPDFReader(num) {
+    stopIntroAudio();
+    const ch = notesChapters.find(c => c.num === num);
+    if (!ch) return;
+
+    currentOpenChapter = num;
+    document.getElementById('pdfDocTitle').textContent = `Ch ${ch.num}: ${ch.title}`;
+    document.getElementById('pdfModal').classList.add('open');
+    document.getElementById('pdfLoader').style.display = 'block';
+    document.getElementById('pdfLoader').textContent = '⏳ Loading secure notes... Please wait.';
+    document.getElementById('canvasWrapper').style.display = 'none';
+    document.body.style.overflow = 'hidden';
+
+    // Auto-scale nicely for mobile vs desktop
+    scale = window.innerWidth < 640 ? 1.0 : 1.35;
+    document.getElementById('zoomLabel').textContent = Math.round(scale * 100) + '%';
+
+    const pdfUrl = encodeURIComponent(ch.file);
+    pdfjsLib.getDocument(pdfUrl).promise.then(doc => {
+      pdfDoc = doc;
+      pageNum = 1;
+      document.getElementById('pdfLoader').style.display = 'none';
+      document.getElementById('canvasWrapper').style.display = 'inline-block';
+      renderPage(pageNum);
+    }).catch(() => {
+      document.getElementById('pdfLoader').textContent = '⚠️ Could not load PDF file. Please ensure the PDF is uploaded to GitHub with its exact filename.';
+    });
+  }
+
+  function renderPage(num) {
+    if (!pdfDoc) return;
+    pageRendering = true;
+    pdfDoc.getPage(num).then(page => {
+      const canvas = document.getElementById('pdfCanvas');
+      const ctx = canvas.getContext('2d');
+      const viewport = page.getViewport({ scale: scale });
+      const outputScale = window.devicePixelRatio || 1;
+
+      canvas.width = Math.floor(viewport.width * outputScale);
+      canvas.height = Math.floor(viewport.height * outputScale);
+      canvas.style.width = Math.floor(viewport.width) + 'px';
+      canvas.style.height = Math.floor(viewport.height) + 'px';
+
+      const transform = outputScale !== 1 ? [outputScale, 0, 0, outputScale, 0, 0] : null;
+      const renderTask = page.render({ canvasContext: ctx, transform: transform, viewport: viewport });
+
+      renderTask.promise.then(() => {
+        pageRendering = false;
+        if (pageNumPending !== null) {
+          renderPage(pageNumPending);
+          pageNumPending = null;
+        }
+      });
+    });
+
+    document.getElementById('pageIndicator').textContent = `Page ${num} / ${pdfDoc.numPages}`;
+    document.getElementById('prevPageBtn').disabled = (num <= 1);
+    document.getElementById('nextPageBtn').disabled = (num >= pdfDoc.numPages);
+    document.getElementById('pdfViewport').scrollTop = 0;
+  }
+
+  function queueRenderPage(num) {
+    if (pageRendering) pageNumPending = num;
+    else renderPage(num);
+  }
+
+  function changePage(delta) {
+    if (!pdfDoc) return;
+    const next = pageNum + delta;
+    if (next < 1 || next > pdfDoc.numPages) return;
+    pageNum = next;
+    queueRenderPage(pageNum);
+  }
+
+  function zoomPDF(delta) {
+    if (!pdfDoc) return;
+    scale = Math.max(0.6, Math.min(2.6, +(scale + delta).toFixed(2)));
+    document.getElementById('zoomLabel').textContent = Math.round(scale * 100) + '%';
+    queueRenderPage(pageNum);
+  }
+
+  function closePDFReader() {
+    document.getElementById('pdfModal').classList.remove('open');
+    document.body.style.overflow = '';
+    pdfDoc = null;
+    currentOpenChapter = null;
+  }
+
+  /* ================= 6. INTRO MODAL & AUDIO ================= */
+  function openIntroModal() {
+    document.getElementById('introModal').classList.add('open');
+  }
+
+  function closeIntroModal() {
+    stopIntroAudio();
+    document.getElementById('introModal').classList.remove('open');
+  }
+
+  function playIntroAudio() {
+    stopIntroAudio();
+    const mp3 = document.getElementById('customIntroAudio');
+    const playPromise = mp3.play();
+    if (playPromise !== undefined) {
+      playPromise.catch(() => {
+        speakHinglishFallback();
+      });
+    } else {
+      speakHinglishFallback();
+    }
+  }
+
+  function speakHinglishFallback() {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(INTRO_SCRIPT_TEXT);
+    u.lang = 'en-IN';
+    u.rate = 0.94;
+    window.speechSynthesis.speak(u);
+  }
+
+  function stopIntroAudio() {
+    const mp3 = document.getElementById('customIntroAudio');
+    if (mp3) { mp3.pause(); mp3.currentTime = 0; }
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  }
+
+  function toggleDarkMode() {
+    document.body.classList.toggle('dark-mode');
+    const isDark = document.body.classList.contains('dark-mode');
+    try { localStorage.setItem(KEY_DARK, isDark); } catch (e) {}
+    document.getElementById('themeBtn').innerHTML = isDark ? '☀️ Light' : '🌙 Night';
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem(KEY_DARK) === 'true') {
+      document.body.classList.add('dark-mode');
+      document.getElementById('themeBtn').innerHTML = '☀️ Light';
+    }
+    updateProgress();
+    renderChapters();
+  });
+</script>
+</body>
+</html>
